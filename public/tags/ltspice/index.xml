@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LTspice on Aria Fateh Kerdari</title>
+    <link>http://localhost:1313/tags/ltspice/</link>
+    <description>Recent content in LTspice on Aria Fateh Kerdari</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <managingEditor>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</managingEditor>
+    <webMaster>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</webMaster>
+    
+    <lastBuildDate>Wed, 11 Nov 2026 16:21:07 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/ltspice/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Designing an Amplifier from Scratch</title>
+      <link>http://localhost:1313/posts/designing-an-amplifier-from-scratch/</link>
+      <pubDate>Wed, 11 Nov 2026 16:21:07 +0000</pubDate>
+      <author>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</author>
+      <guid>http://localhost:1313/posts/designing-an-amplifier-from-scratch/</guid>
+      <description>An LTspice case study on transistor biasing, output drive, and feedback across two amplifier designs.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/designing-an-amplifier-from-scratch/featured.jpeg" />
+    </item>
+    
+  </channel>
+</rss>

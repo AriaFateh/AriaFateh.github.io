@@ -9,8 +9,7 @@ displayName = "EN"
 isoCode = "en"
 rtl = false
 dateFormat = "2 January 2006"
-description = "Aria Fateh Kerdari | Electrical engineering, mathematics, astronomy, and notes from the road."
-logo = "smallLogo.png"
+description = "Personal website of Aria Fateh Kerdari, an electrical engineering student at Sharif University of Technology and IOAA gold medalist."
 
 [params.author]
 email = "fatehkerdariaria@gmail.com"

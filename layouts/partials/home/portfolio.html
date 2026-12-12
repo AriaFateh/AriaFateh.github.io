@@ -1,0 +1,86 @@
+{{ $about := site.GetPage "/aboutme" }}
+{{ $writing := site.GetPage "/posts" }}
+{{ $project := site.GetPage .Params.featuredProject.page }}
+
+{{ with site.Params.homepage.homepageImage }}
+  {{ with resources.Get . }}
+    <div class="pointer-events-none fixed inset-x-0 top-0 -z-10" aria-hidden="true">
+      <img class="nozoom h-[1000px] w-full object-cover" src="{{ .RelPermalink }}" alt="">
+      <div class="from-neutral absolute inset-0 bg-gradient-to-t to-transparent dark:from-neutral-800"></div>
+      <div class="from-neutral absolute inset-0 bg-gradient-to-t to-neutral-100 opacity-60 dark:from-neutral-800 dark:to-neutral-800"></div>
+    </div>
+    {{ if site.Params.homepage.layoutBackgroundBlur }}
+      <div id="background-blur"
+        class="pointer-events-none fixed inset-x-0 top-0 h-full opacity-0 single_hero_background backdrop-blur-xl bg-neutral-100/75 dark:bg-neutral-800/60"></div>
+      {{ $blur := resources.Get "js/background-blur.js" | resources.Minify | resources.Fingerprint site.Params.fingerprintAlgorithm }}
+      <script src="{{ $blur.RelPermalink }}" integrity="{{ $blur.Data.Integrity }}" data-blur-id="background-blur"></script>
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+<div class="portfolio-home">
+  <header class="portfolio-intro">
+    <div class="portfolio-intro-content">
+      <p class="portfolio-label">{{ .Params.role }}</p>
+      <h1>{{ .Title }}</h1>
+      <p class="portfolio-affiliation">{{ .Params.affiliation }}</p>
+      <div class="portfolio-bio">{{ .Content }}</div>
+      <p class="portfolio-credential">
+        <span aria-hidden="true">{{ partial "icon.html" "star" }}</span>
+        {{ .Params.credential }}
+      </p>
+      <div class="portfolio-actions">
+        <a class="portfolio-button portfolio-button-primary" href="{{ $about.RelPermalink }}">About me</a>
+        <a class="portfolio-button" href="mailto:{{ site.Params.author.email }}">
+          <span aria-hidden="true">{{ partial "icon.html" "envelope" }}</span>
+          Email me
+        </a>
+      </div>
+    </div>
+    {{ with $about.Resources.GetMatch "Image.JPG" }}
+      {{ $small := .Fill "480x480 Center webp q84" }}
+      {{ $large := .Fill "800x800 Center webp q84" }}
+      <img class="portfolio-portrait nozoom" src="{{ $small.RelPermalink }}"
+        srcset="{{ $small.RelPermalink }} 480w, {{ $large.RelPermalink }} 800w"
+        sizes="(max-width: 700px) min(85vw, 384px), 360px"
+        width="{{ $small.Width }}" height="{{ $small.Height }}"
+        alt="Portrait of {{ $.Title }}" fetchpriority="high">
+    {{ end }}
+  </header>
+
+  {{ with $project }}
+    <section class="portfolio-section" aria-labelledby="featured-project">
+      <div class="portfolio-section-header">
+        <h2 id="featured-project">Featured project</h2>
+        <a class="portfolio-link" href="{{ $writing.RelPermalink }}">All writing <span aria-hidden="true">→</span></a>
+      </div>
+      <article class="portfolio-project">
+        {{ with .Resources.GetMatch "featured*" }}
+          {{ $cover := .Fill "640x420 Center webp q82" }}
+          <img class="portfolio-project-image nozoom" src="{{ $cover.RelPermalink }}"
+            width="{{ $cover.Width }}" height="{{ $cover.Height }}" alt="" loading="lazy">
+        {{ end }}
+        <div class="portfolio-project-content">
+          <p class="portfolio-label">{{ $.Params.featuredProject.context }}</p>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">→</span></a></h3>
+          <p>{{ .Description }}</p>
+        </div>
+      </article>
+    </section>
+  {{ end }}
+
+  <section class="portfolio-section" aria-labelledby="engineering-interests">
+    <div class="portfolio-section-header">
+      <h2 id="engineering-interests">Engineering interests</h2>
+    </div>
+    <ul class="portfolio-focus">
+      {{ range .Params.focus }}
+        <li>
+          <div class="portfolio-focus-icon" aria-hidden="true">{{ partial "icon.html" .icon }}</div>
+          <h3>{{ .title }}</h3>
+          <p>{{ .description }}</p>
+        </li>
+      {{ end }}
+    </ul>
+  </section>
+</div>

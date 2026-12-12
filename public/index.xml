@@ -2,43 +2,33 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Aria Fateh Kerdari</title>
-    <link>http://localhost:40675/</link>
+    <link>http://localhost:1313/</link>
     <description>Recent content on Aria Fateh Kerdari</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <managingEditor>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</managingEditor>
     <webMaster>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</webMaster>
     
-    <lastBuildDate>Sun, 06 Sep 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:40675/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 11 Nov 2026 16:21:07 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
-      <title>A small corner of the internet</title>
-      <link>http://localhost:40675/blog/firstarticle/</link>
-      <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
+      <title>Designing an Amplifier from Scratch</title>
+      <link>http://localhost:1313/posts/designing-an-amplifier-from-scratch/</link>
+      <pubDate>Wed, 11 Nov 2026 16:21:07 +0000</pubDate>
       <author>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</author>
-      <guid>http://localhost:40675/blog/firstarticle/</guid>
-      <description>Why I am building a personal site, and what I hope to keep here.</description>
-      
+      <guid>http://localhost:1313/posts/designing-an-amplifier-from-scratch/</guid>
+      <description>An LTspice case study on transistor biasing, output drive, and feedback across two amplifier designs.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/designing-an-amplifier-from-scratch/featured.jpeg" />
     </item>
     
     <item>
-      <title>Hello it is another article</title>
-      <link>http://localhost:40675/blog/another-article/</link>
-      <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
+      <title>About</title>
+      <link>http://localhost:1313/aboutme/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</author>
-      <guid>http://localhost:40675/blog/another-article/</guid>
-      <description>A short note on observation, astronomy, and the value of a second look.</description>
+      <guid>http://localhost:1313/aboutme/</guid>
+      <description></description>
       
-    </item>
-    
-    <item>
-      <title>Learning to look twice</title>
-      <link>http://localhost:40675/blog/new-article/</link>
-      <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
-      <author>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</author>
-      <guid>http://localhost:40675/blog/new-article/</guid>
-      <description>A short note on observation, astronomy, and the value of a second look.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:40675/blog/new-article/featured.png" />
     </item>
     
   </channel>

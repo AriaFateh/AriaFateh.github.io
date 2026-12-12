@@ -1,26 +1,22 @@
 ---
 title: "Aria Fateh Kerdari"
-description: "Electrical engineering, mathematics, astronomy, and notes from the road.
-"
-showRecent: true
+description: "Aria Fateh Kerdari is an electrical engineering student at Sharif University of Technology and an International Olympiad on Astronomy and Astrophysics gold medalist."
+role: "Electrical engineering student"
+affiliation: "Sharif University of Technology"
+credential: "International Olympiad on Astronomy and Astrophysics gold medalist"
+featuredProject:
+  page: "/posts/designing-an-amplifier-from-scratch"
+  context: "Electronics II · LTspice"
+focus:
+  - title: "Biomedical imaging"
+    icon: "image"
+    description: "Needle detection in medical images for biopsy and tissue sampling."
+  - title: "Robotics"
+    icon: "code"
+    description: "ROS, sensor integration, and motor control, including telemetry and navigation for an RC car."
+  - title: "Analog circuits"
+    icon: "signal"
+    description: "Discrete amplifier design, transistor biasing, and feedback."
 ---
 
-## Curious about how things work
-
-I am Aria Fateh Kerdari, an electrical engineering student at Sharif University of Technology and an IOAA gold medalist.
-
-This is my corner of the web for writing, learning in public, and keeping track of the questions that stay interesting after the first answer. I write about engineering, mathematics, astronomy, and the small experiments that connect them.
-
-{{< button href="/aboutme/" target="_self" >}}
-  More about me
-{{< /button >}}
-
-{{< button href="/blog/" target="_self" >}}
-  Read the blog
-{{< /button >}}
-
-## What you will find here
-
-- **Engineering notes** about building a stronger intuition for circuits, systems, and computation.
-- **Astronomy and mathematics** from the subjects that first taught me to look closely.
-- **Working notes** from projects, books, and questions I am still carrying around.
+I’m working on needle detection in biomedical imaging and exploring the design of robots and analog circuits.

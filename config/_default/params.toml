@@ -23,9 +23,7 @@ verification = { }
 rssnext = { }
 advertisement = { }
 enableStyledScrollbar = true
-defaultBackgroundImage = "default"
-defaultFeaturedImage = "back2.jpg"
-defaultSocialImage = "logo.jpg"
+mainSections = ["posts"]
 highlightCurrentMenuArea = true
 smartTOC = true
 
@@ -46,16 +44,9 @@ showAppearanceSwitcher = true
 showScrollToTop = true
 
 [homepage]
-layout = "background"
-showRecent = true
-showRecentItems = 5
-showMoreLink = false
-showMoreLinkDest = "/posts/"
-cardView = true
-cardViewScreenWidth = true
-layoutBackgroundBlur = true
-disableHeroImageFilter = false
+layout = "portfolio"
 homepageImage = "background.jpg"
+layoutBackgroundBlur = true
 
 [article]
 showDate = true
@@ -64,7 +55,7 @@ showLikes = false
 showDateOnlyInArticle = true
 showDateUpdated = false
 showAuthor = false
-showHero = true
+showHero = false
 layoutBackgroundBlur = true
 layoutBackgroundHeaderSpace = true
 showBreadcrumbs = false
@@ -89,17 +80,17 @@ heroStyle = "background"
 showRelatedContent = false
 
 [list]
-showHero = true
+showHero = false
 layoutBackgroundBlur = true
 layoutBackgroundHeaderSpace = true
 showBreadcrumbs = false
-showSummary = false
+showSummary = true
 showViews = false
 showLikes = false
 showTableOfContents = false
 showCards = false
 orderByWeight = false
-groupByYear = true
+groupByYear = false
 cardView = false
 cardViewScreenWidth = false
 constrainItemsWidth = false

@@ -37,12 +37,12 @@ jobs:
           extended: true
 
       - name: Build
-        run: hugo --gc --minify --baseURL "https://ariafateh.github.io/"
+        run: hugo --gc --minify --baseURL "https://ariafateh.github.io/" --destination "${RUNNER_TEMP}/hugo-public"
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: ${{ runner.temp }}/hugo-public
 
   deploy:
     environment:
