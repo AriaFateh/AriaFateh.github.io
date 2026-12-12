@@ -1,7 +1,7 @@
 ---
 title: "Hello it is another article"
 date: 2026-08-20
-draft: false
+draft: true
 description: "A short note on observation, astronomy, and the value of a second look."
 summary: "A short note on observation, astronomy, and the value of a second look."
 tags: ["astronomy", "learning", "observation"]

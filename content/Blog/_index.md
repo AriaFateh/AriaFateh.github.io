@@ -1,5 +1,6 @@
 ---
 title: "Blog"
+draft: true
 description: "Notes on engineering, astronomy, mathematics, and learning in public."
 ---
 

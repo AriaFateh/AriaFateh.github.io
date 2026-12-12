@@ -1,7 +1,7 @@
 ---
 title: "A small corner of the internet"
 date: 2026-09-06
-draft: false
+draft: true
 description: "Why I am building a personal site, and what I hope to keep here."
 summary: "Why I am building a personal site, and what I hope to keep here."
 tags: ["life", "writing", "web"]

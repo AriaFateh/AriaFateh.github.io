@@ -1,0 +1,4 @@
+{{ if and .IsPage (eq .Section "posts") }}
+  {{ $styles := resources.Get "css/article.css" | resources.Minify | resources.Fingerprint site.Params.fingerprintAlgorithm }}
+  <link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}">
+{{ end }}

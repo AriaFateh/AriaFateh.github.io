@@ -1,4 +1,7 @@
 ---
-title: "Posts"
+title: "Writing"
+description: "Project write-ups and technical notes by Aria Fateh Kerdari."
+aliases: ["/blog/"]
 ---
-# HIIII
+
+Project write-ups and technical notes on electrical engineering.
