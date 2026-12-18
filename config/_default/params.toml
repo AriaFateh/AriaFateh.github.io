@@ -45,7 +45,7 @@ showScrollToTop = true
 
 [homepage]
 layout = "portfolio"
-homepageImage = "background.jpg"
+homepageImage = "milky-way-rocky-mountain.webp"
 layoutBackgroundBlur = true
 
 [article]
@@ -80,7 +80,8 @@ heroStyle = "background"
 showRelatedContent = false
 
 [list]
-showHero = false
+showHero = true
+heroStyle = "site-background"
 layoutBackgroundBlur = true
 layoutBackgroundHeaderSpace = true
 showBreadcrumbs = false

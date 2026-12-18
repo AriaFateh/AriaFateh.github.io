@@ -1,7 +1,13 @@
 ---
 title: "Writing"
-description: "Project write-ups and technical notes by Aria Fateh Kerdari."
+description: "Engineering project write-ups and personal stories by Aria Fateh Kerdari."
 aliases: ["/blog/"]
+cascade:
+  params:
+    showHero: true
+    heroStyle: "big"
+  target:
+    kind: "page"
 ---
 
-Project write-ups and technical notes on electrical engineering.
+I write about my engineering projects and share a few stories from my time in astronomy and beyond.

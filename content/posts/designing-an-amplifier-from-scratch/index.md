@@ -6,6 +6,7 @@ summary: "An LTspice case study on transistor biasing, output drive, and feedbac
 description: "An Electronics II project that progressed from an all-BJT voltage amplifier to a MOSFET–BJT audio amplifier with global feedback."
 tags: ["Electronics", "Analog Design", "LTspice"]
 showTableOfContents: true
+alt: "Close-up of a green circuit board with discrete components and integrated circuits"
 ---
 {{< katex >}}
 

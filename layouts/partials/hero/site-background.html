@@ -1,0 +1,21 @@
+{{/* Milky Way over Rocky Mountain National Park, NPS/Jeremy M. White, public domain.
+     https://commons.wikimedia.org/wiki/File:Milky_Way_Over_Rocky_Mountain_National_Park_(26367177284).jpg */}}
+{{ with site.Params.homepage.homepageImage }}
+  {{ with resources.Get . }}
+    {{ $small := .Resize "960x webp q78" }}
+    {{ $large := .Resize "1920x webp q82" }}
+    <div class="pointer-events-none fixed inset-x-0 top-0 -z-10" aria-hidden="true">
+      <img class="nozoom h-[1000px] w-full object-cover" alt=""
+        src="{{ $large.RelPermalink }}" srcset="{{ $small.RelPermalink }} 960w, {{ $large.RelPermalink }} 1920w"
+        sizes="100vw" decoding="async" fetchpriority="high">
+      <div class="from-neutral absolute inset-0 bg-gradient-to-t to-transparent dark:from-neutral-800"></div>
+      <div class="from-neutral absolute inset-0 bg-gradient-to-t to-neutral-100 opacity-60 dark:from-neutral-800 dark:to-neutral-800"></div>
+    </div>
+    {{ if site.Params.homepage.layoutBackgroundBlur }}
+      <div id="background-blur"
+        class="pointer-events-none fixed inset-x-0 top-0 h-full opacity-0 single_hero_background backdrop-blur-xl bg-neutral-100/75 dark:bg-neutral-800/60"></div>
+      {{ $blur := resources.Get "js/background-blur.js" | resources.Minify | resources.Fingerprint site.Params.fingerprintAlgorithm }}
+      <script src="{{ $blur.RelPermalink }}" integrity="{{ $blur.Data.Integrity }}" data-blur-id="background-blur"></script>
+    {{ end }}
+  {{ end }}
+{{ end }}

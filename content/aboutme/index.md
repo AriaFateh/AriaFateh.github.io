@@ -1,27 +1,24 @@
 ---
 title: "About"
-description: "Aria Fateh Kerdari’s background in electrical engineering and astronomy, current technical interests, and contact information."
+description: "A short introduction to Aria Fateh Kerdari, from growing up curious about physics in Qazvin to studying electrical engineering and teaching astronomy."
 showDate: false
 showPagination: false
-showHero: false
+showHero: true
+heroStyle: "site-background"
 build:
   publishResources: false
 ---
 
-I’m Aria Fateh Kerdari, an electrical engineering student at Sharif University of Technology.
+Hi, I’m Aria Fateh Kerdari. I was born in Qazvin, Iran, and I study electrical engineering at Sharif University of Technology.
 
 {{< figure src="Image.JPG" alt="Portrait of Aria Fateh Kerdari" class="max-w-sm" >}}
 
-## Engineering interests
+I got into physics in seventh grade through documentaries. During the pandemic, I’d start with a video about a NASA mission and end up looking up something about the universe I’d never heard of. One day I saw a school post about Olympiad medals. I went looking for a physics class and [found my way to astronomy at Avastar]({{< relref "/posts/how-i-found-the-astronomy-olympiad" >}}). It still makes me smile that I teach there now.
 
-- **Biomedical imaging.** I’m working on needle detection in medical images, with applications in biopsy and tissue sampling.
-- **Robotics.** I’ve worked with the Robot Operating System (ROS), sensor integration, and motor control, including telemetry and navigation for an RC car.
-- **Circuits and computer architecture.** I’m interested in analog circuit design and how hardware implements computation. For my Electronics II project, I [designed and simulated a discrete transistor amplifier]({{< relref "/posts/designing-an-amplifier-from-scratch" >}}).
+For a while, I wondered if choosing engineering meant I’d changed. I think I’m still the same person who used to spend an afternoon following a question. I love the moment when an idea finally clicks. A bike ride, a good song, or a sunset can give me the same feeling.
 
-## Astronomy
-
-I earned a gold medal at the International Olympiad on Astronomy and Astrophysics (IOAA). Astronomy remains an interest alongside physics and mathematics.
+This is my little corner of the internet. I’m glad you stopped by.
 
 ## Contact
 
-Email me at [fatehkerdariaria@gmail.com](mailto:fatehkerdariaria@gmail.com).
+You can reach me at [fatehkerdariaria@gmail.com](mailto:fatehkerdariaria@gmail.com).
