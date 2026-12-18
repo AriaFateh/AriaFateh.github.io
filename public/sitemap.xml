@@ -4,18 +4,42 @@
 
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-11-11T16:21:07+00:00</lastmod>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>http://localhost:1313/posts/designing-an-amplifier-from-scratch/</loc>
-    <lastmod>2026-11-11T16:21:07+00:00</lastmod>
+    <loc>http://localhost:1313/posts/rtl-design/</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:1313/posts/</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/how-i-found-the-astronomy-olympiad/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/sochi-and-brazil-with-my-teammates/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/why-i-chose-electrical-engineering/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/designing-an-amplifier-from-scratch/</loc>
     <lastmod>2026-11-11T16:21:07+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>

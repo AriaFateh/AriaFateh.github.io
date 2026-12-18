@@ -9,7 +9,47 @@
     <managingEditor>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</managingEditor>
     <webMaster>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</webMaster>
     
-    <lastBuildDate>Wed, 11 Nov 2026 16:21:07 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Building PARS-16, a 16-Bit Processor</title>
+      <link>http://localhost:1313/posts/rtl-design/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <author>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</author>
+      <guid>http://localhost:1313/posts/rtl-design/</guid>
+      <description>I built a single-cycle processor in Digital and wrote a Python assembler for it. Here’s how I connected instruction encoding, datapath design, and testing.</description>
+      
+    </item>
+    
+    <item>
+      <title>How I Found the Astronomy Olympiad</title>
+      <link>http://localhost:1313/posts/how-i-found-the-astronomy-olympiad/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <author>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</author>
+      <guid>http://localhost:1313/posts/how-i-found-the-astronomy-olympiad/</guid>
+      <description>A school post led me to my first class at Avastar, two summers of Olympiad exams, and the people who made me want to keep going.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/how-i-found-the-astronomy-olympiad/featured-andromeda.webp" />
+    </item>
+    
+    <item>
+      <title>Sochi and Brazil with My Teammates</title>
+      <link>http://localhost:1313/posts/sochi-and-brazil-with-my-teammates/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <author>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</author>
+      <guid>http://localhost:1313/posts/sochi-and-brazil-with-my-teammates/</guid>
+      <description>My first competition abroad involved 20,000 rows in Excel. By the next one, in Brazil, I’d learned Python and made some very good friends.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/sochi-and-brazil-with-my-teammates/featured-team.webp" />
+    </item>
+    
+    <item>
+      <title>Why I Chose Electrical Engineering</title>
+      <link>http://localhost:1313/posts/why-i-chose-electrical-engineering/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <author>fatehkerdariaria@gmail.com (Aria Fateh Kerdari)</author>
+      <guid>http://localhost:1313/posts/why-i-chose-electrical-engineering/</guid>
+      <description>How I chose what to study after the Astronomy Olympiad, and why I like writing code that makes something happen on a circuit board.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/posts/why-i-chose-electrical-engineering/featured-portrait.webp" />
+    </item>
     
     <item>
       <title>Designing an Amplifier from Scratch</title>

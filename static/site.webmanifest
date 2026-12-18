@@ -1,0 +1,11 @@
+{
+  "name": "Aria Fateh Kerdari",
+  "short_name": "Aria",
+  "icons": [
+    { "src": "aria-avatar-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "aria-avatar-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#182c35",
+  "background_color": "#182c35",
+  "display": "standalone"
+}

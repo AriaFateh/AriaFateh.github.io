@@ -1,0 +1,14 @@
+{{- $name := .Get "src" -}}
+{{- with .Page.Resources.Get $name -}}
+  {{- $photo := .Filter images.AutoOrient (images.Process "fit 1200x960 webp q82") -}}
+  <figure>
+    <img class="my-0 h-auto w-full rounded-md"
+      src="{{ $photo.RelPermalink }}"
+      alt="{{ $.Get "alt" }}"
+      width="{{ $photo.Width }}" height="{{ $photo.Height }}"
+      loading="lazy" decoding="async">
+    <figcaption>{{ $.Get "caption" }}</figcaption>
+  </figure>
+{{- else -}}
+  {{- errorf "Photo %q was not found in the page bundle at %s" $name .Position -}}
+{{- end -}}
